@@ -1,7 +1,5 @@
 # Threat Hunt Report: PwnCrypt Ransomware Investigation
 
-## Pre-Threat Hunt Intelligence
-
 ---
 
 # Technology Utilized
@@ -13,6 +11,8 @@
 - MITRE ATT&CK Framework | Mapping to relevant tactics, techniques, & procedures (TTPs)
 
 ---
+
+## Pre-Threat Hunt Intelligence
 
 ### Threat Overview
 - **Ransomware Family:** PwnCrypt
